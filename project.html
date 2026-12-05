@@ -1,9 +1,133 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Projects | Daisy Awuor</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"></head><body>
 <header class="site-header"><nav class="navbar" aria-label="Main navigation"><a class="logo" href="index.html">Daisy Awuor</a><div class="desktop-nav"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="project.html" aria-current="page">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div><details class="mobile-nav"><summary>Menu</summary><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="project.html" aria-current="page">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></details></nav></header>
-<main><h1>My Projects</h1><p class="page-intro">A few projects and exercises from my web development journey.</p><section class="project-grid" aria-label="Project cards">
-<article class="project-card"><img src="https://placehold.co/720x480/eef2ff/3730a3?text=Portfolio" alt="Personal portfolio preview" width="720" height="480"><div class="project-card-body"><h2>Personal Portfolio</h2><p>A multi-page introduction to my background, interests, and learning journey.</p><div class="tag-list"><span class="tag">HTML</span><span class="tag">CSS</span></div><a class="button button-primary" href="index.html">View portfolio</a></div></article>
-<article class="project-card"><img src="https://placehold.co/720x480/f5f3ff/5b21b6?text=FridgeChef" alt="FridgeChef recipe idea preview" width="720" height="480"><div class="project-card-body"><h2>FridgeChef</h2><p>A recipe idea that helps people make meals from ingredients they already have.</p><div class="tag-list"><span class="tag">Idea</span><span class="tag">Planning</span></div><a class="button button-secondary" href="mailto:daisyaongola@gmail.com?subject=FridgeChef">Ask about this idea</a></div></article>
-<article class="project-card"><img src="https://placehold.co/720x480/ecfeff/155e75?text=Box+Model" alt="CSS box model exercise preview" width="720" height="480"><div class="project-card-body"><h2>CSS Box Model</h2><p>A visual exercise exploring content, padding, borders, and margins.</p><div class="tag-list"><span class="tag">CSS</span><span class="tag">Practice</span></div><a class="button button-primary" href="box-model-practice.html">Open exercise</a></div></article></section>
-<section class="section"><h2>Button styles</h2><div class="tags"><a class="button button-primary" href="contact.html">Primary</a><a class="button button-secondary" href="about.html">Secondary</a><button class="button button-danger" type="button">Danger</button><button class="button button-disabled" type="button" disabled>Disabled</button></div></section>
-<section class="section"><h2>Responsive gallery</h2><p class="page-intro">The full six-image CSS Grid practice gallery is on the <a href="image.html">gallery exercise page</a>.</p></section></main>
+<main>
+  <h1>My Projects</h1>
+  <p class="page-intro">
+    A selection of applications and learning projects from my web development
+    journey.
+  </p>
+
+  <section class="project-grid" aria-label="Project cards">
+    <article class="project-card">
+      <img
+        src="https://placehold.co/720x480/eef2ff/3730a3?text=MamaCare"
+        alt="MamaCare community platform preview"
+        width="720"
+        height="480"
+      >
+      <div class="project-card-body">
+        <h2 id="mamacare">MamaCare</h2>
+        <p>
+          A community platform for pregnant women and new mothers. The project
+          includes account registration and login, a protected community feed,
+          post creation and interactions, profile features, and a comments
+          interface.
+        </p>
+        <div class="tag-list">
+          <span class="tag">React</span>
+          <span class="tag">Vite</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Express</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">JWT</span>
+        </div>
+        <a
+          class="button button-primary"
+          href="https://github.com/Daisy10688/iyf-s12-communityhub-team-Daisy10688"
+        >
+          View GitHub repository
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img
+        src="https://placehold.co/720x480/f5f3ff/5b21b6?text=Portfolio"
+        alt="Personal portfolio preview"
+        width="720"
+        height="480"
+      >
+      <div class="project-card-body">
+        <h2>Personal Portfolio</h2>
+        <p>
+          A responsive multi-page site introducing my background, skills, and
+          projects. It includes accessible navigation, contact details, and
+          layout practice with CSS Grid and Flexbox.
+        </p>
+        <div class="tag-list">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">Responsive design</span>
+        </div>
+        <a
+          class="button button-primary"
+          href="https://github.com/Daisy10688/iyf-s12-week-03-Daisy10688"
+        >
+          View GitHub repository
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img
+        src="https://placehold.co/720x480/ecfeff/155e75?text=Web+Practice"
+        alt="Web development practice pages preview"
+        width="720"
+        height="480"
+      >
+      <div class="project-card-body">
+        <h2>Web Development Practice</h2>
+        <p>
+          Small pages and exercises for the CSS box model, Flexbox layouts,
+          a responsive image gallery, a hero section, and terminal-created
+          project scaffolds.
+        </p>
+        <div class="tag-list">
+          <span class="tag">CSS</span>
+          <span class="tag">Flexbox</span>
+          <span class="tag">Grid</span>
+          <span class="tag">Bash</span>
+        </div>
+        <a class="button button-secondary" href="box-model-practice.html">
+          View an exercise
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img
+        src="https://placehold.co/720x480/fef3c7/92400e?text=FridgeChef"
+        alt="FridgeChef concept preview"
+        width="720"
+        height="480"
+      >
+      <div class="project-card-body">
+        <h2>FridgeChef concept</h2>
+        <p>
+          A recipe idea for helping people plan meals from ingredients they
+          already have. This is an early concept, not a completed application.
+        </p>
+        <div class="tag-list">
+          <span class="tag">Concept</span>
+          <span class="tag">Planning</span>
+        </div>
+        <a
+          class="button button-secondary"
+          href="mailto:daisyaongola@gmail.com?subject=FridgeChef"
+        >
+          Ask about the idea
+        </a>
+      </div>
+    </article>
+  </section>
+
+  <section class="section">
+    <h2>More practice</h2>
+    <p class="page-intro">
+      Explore the <a href="image.html">responsive gallery</a>,
+      <a href="flexbox-practice.html">Flexbox page</a>, and
+      <a href="hero-practice.html">hero section exercise</a>.
+    </p>
+  </section>
+</main>
 <footer class="site-footer"><div class="footer-grid"><section><h2>About</h2><p>Student and aspiring web developer learning to build useful, accessible websites.</p></section><section><h2>Explore</h2><ul><li><a href="about.html">About Daisy</a></li><li><a href="contact.html">Contact</a></li></ul></section><section><h2>Practice</h2><ul><li><a href="box-model-practice.html">Box model</a></li><li><a href="flexbox-practice.html">Flexbox</a></li><li><a href="image.html">Grid gallery</a></li></ul></section><section><h2>Connect</h2><p><a href="mailto:daisyaongola@gmail.com"><span aria-hidden="true">✉️</span> Email Daisy</a></p><p><a href="https://github.com/Daisy10688"><span aria-hidden="true">💻</span> GitHub profile</a></p></section></div><p class="copyright">&copy; 2026 Daisy Awuor. All rights reserved.</p></footer></body></html>
